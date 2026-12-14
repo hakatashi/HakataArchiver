@@ -31,7 +31,7 @@
     "aws-lambda": "^1.0.7",
     "dotenv": "^18.0.10",
     "eslint": "^10.16.0",
-    "firebase-admin": "^14.5.1",
+    "firebase-admin": "^14.6.0",
     "scrape-it": "^6.2.0",
     "typescript": "^7.0.2"
   },
