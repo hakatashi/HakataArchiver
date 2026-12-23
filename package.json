@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@hakatashi/eslint-config": "^2.1.1",
-    "@types/aws-lambda": "^8.10.165",
+    "@types/aws-lambda": "^8.10.166",
     "@types/cheerio": "^1.0.0",
     "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.12",
